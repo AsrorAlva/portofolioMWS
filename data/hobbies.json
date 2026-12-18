@@ -1,0 +1,62 @@
+{
+  "_readme": "Hobbies & interests on the About page, shown as a photo gallery. Put photos in assets/images/activities/ (portrait 9:16 looks best) and list them under photos. caption = what you are doing in that photo; it appears in the popup. A photo can also be just a file name. Missing files are hidden automatically.",
+  "photoFolder": "assets/images/activities/",
+  "hobbies": [
+    {
+      "id": "gym-running",
+      "title": "Gym & Running",
+      "supports": [
+        "Focus",
+        "Health & fitness"
+      ],
+      "description": "Regular gym sessions and running keep me healthy and physically fit, and train the discipline and focus I bring into long development sessions.",
+      "photos": [
+        {
+          "src": "gym-running-01.jpg",
+          "caption": ""
+        },
+        {
+          "src": "gym-running-02.jpg",
+          "caption": ""
+        },
+        {
+          "src": "gym-running-03.jpg",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "id": "metal-music",
+      "title": "Metal Music",
+      "supports": [
+        "Focus",
+        "Free thinking"
+      ],
+      "description": "Metal music is my soundtrack for deep focus while coding, and a way to unwind and let ideas flow freely.",
+      "photos": [
+        {
+          "src": "music-01.jpg",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "id": "tech-events",
+      "title": "Tech Events & Communities",
+      "supports": [
+        "Continuous learning"
+      ],
+      "description": "I enjoy joining developer events and community sessions, such as GDG DevFest Bogor 2026, to learn new tools like Firebase AI Logic and bring fresh ideas back into my work.",
+      "photos": [
+        {
+          "src": "tech-events-01.jpg",
+          "caption": ""
+        },
+        {
+          "src": "tech-events-02.jpg",
+          "caption": ""
+        }
+      ]
+    }
+  ]
+}

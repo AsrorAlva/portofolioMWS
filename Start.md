@@ -1,4 +1,4 @@
-# PROJECT PROMPT — PROFESSIONAL DEVELOPER PORTFOLIO
+<!-- # PROJECT PROMPT — PROFESSIONAL DEVELOPER PORTFOLIO
 ## Muhammad Asror Alva | Minimalist Terminal Portfolio
 
 Buatkan sebuah website portofolio profesional yang lengkap untuk saya menggunakan HTML, CSS, dan Vanilla JavaScript.
@@ -975,4 +975,4 @@ Hasil akhir harus menjadi personal developer portfolio yang:
 
 **Prioritas utama: Completeness, Readability, Evidence, Professionalism, Maintainability, dan Deployment Compatibility.**
 
-Jangan mengorbankan usability demi estetika.
+Jangan mengorbankan usability demi estetika. -->

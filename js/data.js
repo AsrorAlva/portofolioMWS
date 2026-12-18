@@ -1,7 +1,7 @@
 // Central content store. Replace pending values only with verified information.
 
 export const profileData = {
-  github: "https://github.com/MWS-MAD-Labs",
+  github: "https://github.com/AsrorAlva",
   email: "asror@millennia21.id",
   image: "assets/images/profile/profile.png",
 };
